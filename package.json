@@ -1,0 +1,23 @@
+{
+  "name": "@ravitharun/alert-ui",
+  "version": "1.0.0",
+  "description": "A simple React alert component with Tailwind styles",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "@vitejs/plugin-react": "^5.1.1",
+    "tailwindcss": "^4.1.17"
+  }
+}
